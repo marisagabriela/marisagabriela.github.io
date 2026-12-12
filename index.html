@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Marisa Gabriela · Portfólio de design</title>
-<meta name="claude:search" content="Portfólio de design gráfico para redes sociais, com carrosséis completos e posts de Instagram. Fundo escuro com título dourado em serifa, faixa bege de apresentação, fileiras de carrosséis que deslizam e abrem em tela cheia, grade de posts em três colunas e contatos no fim. Parece um portfólio de designer ou de social media.">
+<meta name="claude:search" content="Portfólio de design, fotografia e edição: carrosséis completos e posts de Instagram, fotos de eventos e vídeos. Fundo escuro com título dourado em serifa, faixa bege de apresentação com retrato em arco, fileiras de carrosséis que deslizam e abrem em tela cheia, grade de posts em três colunas, galerias de fotos, players de vídeo e contatos no fim.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Portfólio de design de Marisa Gabriela Barros: carrosséis e posts para Instagram.">
 <meta property="og:title" content="Marisa Gabriela · Portfólio de design">
@@ -67,10 +67,11 @@ h1{margin:14px 0 22px -.05em;font:400 clamp(92px,16vw,232px)/.78 "Cormorant Gara
 .facts small{display:block;font-size:10px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#6d5243}
 .facts b{font-weight:500;font-size:15px}
 .fan{position:relative;aspect-ratio:1/1.05;max-width:520px;width:100%;justify-self:center}
-.fan img{position:absolute;width:56%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 24px 50px rgba(46,33,28,.35);border-radius:2px}
-.fan img:nth-child(1){left:0;top:10%;transform:rotate(-9deg)}
-.fan img:nth-child(2){left:44%;top:12%;transform:rotate(8deg)}
-.fan img:nth-child(3){left:22%;top:2%;z-index:2}
+.fan>img{position:absolute;width:56%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 24px 50px rgba(46,33,28,.35);border-radius:2px}
+.fan>img:nth-child(1){left:0;top:8%;transform:rotate(-9deg)}
+.fan>img:nth-child(2){left:44%;top:10%;transform:rotate(8deg)}
+.me{position:absolute;left:20%;bottom:0;width:60%;aspect-ratio:3/4;z-index:2;overflow:hidden;border-radius:999px 999px 2px 2px;background:#e8dacb;box-shadow:0 24px 50px rgba(46,33,28,.35)}
+.me img{position:absolute;left:0;right:0;bottom:0;margin:0 auto;height:94%;width:auto;max-width:none}
 @media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}}
 
 /* carrosséis */
@@ -100,6 +101,43 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
 .posts .head p{color:#6b5d55}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.6vw,18px);margin-top:clamp(40px,5vw,64px)}
 .grid .im{background:#e3dbd0}
+.posts figcaption{border-color:rgba(35,28,26,.18);color:#6b5d55}
+.dz{margin-top:clamp(56px,7vw,96px);padding-top:26px;border-top:1px solid rgba(35,28,26,.18)}
+.dz-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2.4vw,28px);align-items:start;max-width:880px}
+.dz-g figure img{aspect-ratio:auto}
+.dz-g .im{background:#e3dbd0}
+
+/* grupos (fotografia) */
+.gh{display:flex;justify-content:space-between;align-items:end;gap:10px 28px;flex-wrap:wrap;margin-bottom:18px}
+.gh small{display:block;font-size:10.5px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.gh h4{margin:6px 0 0;font:italic 400 clamp(24px,2.6vw,32px)/1.1 "Cormorant Garamond",Georgia,serif}
+.gh p{margin:0;max-width:46ch;font-size:14px;color:var(--mute)}
+.posts .gh small{color:var(--wine)}.posts .gh p{color:#6b5d55}
+.photos{background:var(--bg2)}
+.grp{margin-top:clamp(52px,6vw,84px);padding-top:26px;border-top:1px solid var(--line)}
+.grp:first-of-type{margin-top:clamp(48px,6vw,84px)}
+.ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.6vw,18px)}
+.ph.q{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ph figure img{aspect-ratio:2/3}
+@media(max-width:640px){.ph.q{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* vídeos */
+.vids{background:var(--tan);color:var(--brown)}
+.vids .lab{color:#6d5243}
+.vids .head p,.vids .vc p{color:#5d4639}
+.vids .vc small{color:#6d5243}
+video{display:block;width:100%;background:#000;border-radius:2px}
+.vd{display:grid;gap:22px 32px;align-items:end}
+.vd.h{grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);margin-top:clamp(48px,6vw,84px)}
+.vd.h video{aspect-ratio:16/9}
+.vv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,64px);margin-top:clamp(40px,5vw,72px);padding-top:clamp(32px,4vw,56px);border-top:1px solid rgba(46,33,28,.28)}
+.vd.v{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.vd.v video{aspect-ratio:512/910}
+.vc small{display:block;font-size:10.5px;font-weight:500;letter-spacing:.26em;text-transform:uppercase}
+.vc h4{margin:6px 0 10px;font:italic 400 clamp(24px,2.6vw,32px)/1.1 "Cormorant Garamond",Georgia,serif}
+.vc p{margin:0;font-size:14px;max-width:34ch}
+@media(max-width:760px){.vd.h,.vv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.vd.v{grid-template-columns:minmax(0,1fr)}.vd.v video{max-width:300px}}
 
 /* contato */
 .final{background:var(--wine)}
@@ -128,7 +166,7 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
 .lb-s{height:100%;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .lb-s::-webkit-scrollbar{display:none}
 .lb-s figure{flex:0 0 100%;display:grid;place-items:center;scroll-snap-align:center;padding:0 max(9vw,16px) 24px;cursor:default}
-.lb-s img{width:auto;max-width:100%;max-height:calc(100svh - 110px);aspect-ratio:4/5;object-fit:contain;transform:none}
+.lb-s img{width:auto;height:auto;max-width:100%;max-height:calc(100svh - 110px);aspect-ratio:auto;object-fit:contain;transform:none}
 .lb-p,.lb-n{position:absolute;top:50%;translate:0 -50%;width:48px;height:48px;border-radius:50%;border:1px solid rgba(243,238,231,.35);background:rgba(21,19,19,.6);font-size:18px}
 .lb-p{left:max(2vw,8px)}.lb-n{right:max(2vw,8px)}
 .lb-p:hover,.lb-n:hover,.lb-x:hover{border-color:var(--gold);color:var(--gold)}
@@ -144,7 +182,7 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
 
 <nav aria-label="Principal"><div class="in">
   <a class="logo" href="#inicio">marisa.</a>
-  <ul><li><a href="#sobre">Sobre</a></li><li><a href="#carrosseis">Carrosséis</a></li><li><a href="#posts">Posts</a></li><li><a href="#contato">Contato</a></li></ul>
+  <ul><li><a href="#sobre">Sobre</a></li><li><a href="#carrosseis">Carrosséis</a></li><li><a href="#posts">Posts</a></li><li><a href="#fotografia">Fotografia</a></li><li><a href="#videos">Vídeos</a></li><li><a href="#contato">Contato</a></li></ul>
 </div></nav>
 
 <header class="hero" id="inicio">
@@ -154,10 +192,10 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
     <g><circle cx="1720" cy="1020" r="260"/><circle cx="1720" cy="1020" r="320"/><circle cx="1720" cy="1020" r="380"/><circle cx="1720" cy="1020" r="440"/><circle cx="1720" cy="1020" r="500"/><circle cx="1720" cy="1020" r="560"/></g>
   </svg>
   <div class="in">
-    <p class="eye">Marisa Gabriela Barros · Portfólio de design</p>
+    <p class="eye">Marisa Gabriela Barros · Portfólio</p>
     <h1>portfólio.</h1>
-    <p class="kick">Design para<br>redes sociais.</p>
-    <p class="lead">Carrosséis e posts para marcas e profissionais, da capa que para o scroll à última lâmina.</p>
+    <p class="kick">Design, fotografia<br>e edição.</p>
+    <p class="lead">Carrosséis e posts para Instagram, fotos de eventos e vídeos, da capa que para o scroll à última lâmina.</p>
     <a class="go" href="#carrosseis">Conheça meu trabalho <span aria-hidden="true">↘</span></a>
   </div>
 </header>
@@ -167,18 +205,18 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
     <div class="rv">
       <p class="lab">01 / Apresentação</p>
       <h2>Quem<br>sou eu?</h2>
-      <p class="big">Sou Marisa Gabriela Barros, apaixonada por arte e criatividade. Hoje crio carrosséis e posts para Instagram, pensando cada lâmina como parte de uma história.</p>
+      <p class="big">Sou Marisa Gabriela Barros, apaixonada por arte e criatividade. Crio carrosséis e posts para Instagram, fotografo eventos e edito fotos e vídeos, pensando cada imagem como parte de uma história.</p>
       <div class="facts">
         <div><small>Formação</small><b>Técnico em Administração</b></div>
         <div><small>Aprendizado</small><b>Curso de Photoshop e design na SAGA</b></div>
-        <div><small>Foco</small><b>Carrosséis e posts para Instagram</b></div>
+        <div><small>Foco</small><b>Design para Instagram, fotografia e edição</b></div>
         <div><small>Personalidade</small><b>Curiosa e sempre disposta a aprender</b></div>
       </div>
     </div>
-    <div class="fan rv" aria-hidden="true">
+    <div class="fan rv">
       <img src="img/c/centurian-livro/01.webp" alt="" width="864" height="1080">
       <img src="img/c/sara-outubro-rosa/01.webp" alt="" width="640" height="800">
-      <img src="img/c/sara-terapia-online/01.webp" alt="" width="640" height="800">
+      <div class="me"><img src="img/sobre/retrato.webp" alt="Retrato de Marisa Gabriela Barros" width="720" height="960"></div>
     </div>
   </div>
 </section>
@@ -196,15 +234,57 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
     <p class="lab">03 / Posts</p>
     <div class="head rv"><h2>Posts de<br>Instagram.</h2><p>Posts únicos, de uma lâmina só. Clique para ampliar.</p></div>
     <div class="grid" id="grid"></div>
+    <div class="dz rv">
+      <div class="gh"><div><small>Design gráfico</small><h4>Peças avulsas</h4></div><p>Uma peça de divulgação de serviços e um projeto conceitual de marca fictícia, criado para estudo de composição e tipografia.</p></div>
+      <div class="dz-g">
+        <figure data-set="dz" data-i="0" tabindex="0" role="button" aria-label="Ampliar peça de divulgação de serviços">
+          <div class="im"><img src="img/d/divulgacao.webp" alt="Arte de divulgação de serviços de eletricista em azul e amarelo" width="1080" height="1080" loading="lazy" decoding="async"></div>
+          <figcaption><span>Divulgação de serviços</span><span aria-hidden="true">+</span></figcaption>
+        </figure>
+        <figure data-set="dz" data-i="1" tabindex="0" role="button" aria-label="Ampliar projeto conceitual">
+          <div class="im"><img src="img/d/conceito.webp" alt="Post de skincare com produtos numa cesta de metal" width="864" height="1152" loading="lazy" decoding="async"></div>
+          <figcaption><span>Projeto conceitual · marca fictícia</span><span aria-hidden="true">+</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="photos" id="fotografia">
+  <div class="in">
+    <p class="lab">04 / Fotografia</p>
+    <div class="head rv"><h2>Fotos de<br>eventos.</h2><p>Fotografias que capturam momentos espontâneos, perspectivas, detalhes e a atmosfera de cada encontro. Clique para ampliar.</p></div>
+    <div id="fotos"></div>
+  </div>
+</section>
+
+<section class="vids" id="videos">
+  <div class="in">
+    <p class="lab">05 / Vídeos</p>
+    <div class="head rv"><h2>Além da<br>fotografia.</h2><p>Histórias em movimento: vídeo de evento e vlogs em formato vertical.</p></div>
+    <article class="vd h rv">
+      <video controls playsinline preload="none" poster="video/01.webp" aria-label="Vídeo 01, save the date de evento"><source src="video/01.mp4" type="video/mp4">Seu navegador não reproduz este vídeo.</video>
+      <div class="vc"><small>Vídeo 01 · 44 s</small><h4>Save the date de evento</h4><p>Minha participação: colaboração na produção audiovisual.</p></div>
+    </article>
+    <div class="vv">
+      <article class="vd v rv">
+        <video controls playsinline preload="none" poster="video/02.webp" aria-label="Vídeo 02, vlog em laboratório"><source src="video/02.mp4" type="video/mp4">Seu navegador não reproduz este vídeo.</video>
+        <div class="vc"><small>Vídeo 02 · vertical · 54 s</small><h4>Vlog em laboratório</h4><p>Registro de uma atividade de pipetagem, gravado e editado em formato de vlog.</p></div>
+      </article>
+      <article class="vd v rv">
+        <video controls playsinline preload="none" poster="video/03.webp" aria-label="Vídeo 03, daily vlog"><source src="video/03.mp4" type="video/mp4">Seu navegador não reproduz este vídeo.</video>
+        <div class="vc"><small>Vídeo 03 · vertical · 81 s</small><h4>Daily vlog</h4><p>Um sábado comigo: registros do cotidiano em sequência, com horários e legendas.</p></div>
+      </article>
+    </div>
   </div>
 </section>
 
 <section class="final" id="contato">
   <div class="in">
-    <p class="lab">04 / Contato</p>
+    <p class="lab">06 / Contato</p>
     <div class="ct">
       <div class="rv">
-        <p class="k">Design · Carrosséis · Posts</p>
+        <p class="k">Design · Fotografia · Edição</p>
         <h2>Vamos<br>conversar?</h2>
         <p class="tx">Entre em contato para conhecer mais sobre meu trabalho e conversar sobre novos projetos.</p>
       </div>
@@ -214,7 +294,7 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
         <a href="https://www.instagram.com/mari.gabib/" target="_blank" rel="noopener"><div><small>Instagram</small><strong>@mari.gabib</strong></div><span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <div class="foot"><span>Marisa Gabriela Barros · Portfólio de design · 2026</span><a href="#inicio">Voltar ao início ↑</a></div>
+    <div class="foot"><span>Marisa Gabriela Barros · Portfólio · 2026</span><a href="#inicio">Voltar ao início ↑</a></div>
   </div>
 </section>
 
@@ -236,7 +316,8 @@ const CAR=[
  {d:'olhar',n:9},
  {d:'sara-outubro-rosa',n:5},
  {d:'centurian-livro',n:5},
- {d:'sara-ansiedade',n:5}
+ {d:'sara-ansiedade',n:5},
+ {d:'dump-outubro',n:6}
 ];
 /* posts únicos: arquivo e texto alternativo (só para leitor de tela) */
 const POST=[
@@ -248,7 +329,17 @@ const POST=[
  ['sara-vida-40','Por que a vida travou perto dos 40?'],
  ['fellipe-1','Seu rendimento caiu?'],
  ['parque-4','Desde 2009 auditamos operações comerciais'],
- ['parque-2','Reunião de marketing: CAC e LTV']
+ ['parque-2','Reunião de marketing: CAC e LTV'],
+ ['dump-agosto','Dump de agosto'],
+ ['dump-setembro','Dump de setembro'],
+ ['confraternizacao','Post de confraternização com quatro fotos']
+];
+/* fotografia: grupos (q = grade de 4 colunas) */
+const FOTO=[
+ {t:'Evento',k:'f/evento-',p:'',a:['Dois participantes em um momento de emoção, em preto e branco','Participantes reunidos durante um evento, em preto e branco','Homem com microfone no palco durante um evento']},
+ {t:'Cobertura fotográfica 01',k:'f/cobertura1-',p:'',a:['Cantora no palco com iluminação colorida','Retrato espontâneo em preto e branco','Três participantes reunidos em um abraço, em preto e branco']},
+ {t:'Cobertura fotográfica 02',k:'f/cobertura2-',q:1,p:'Captação e edição: Marisa Gabriela. Registros de palco, público, atmosfera e bastidores.',a:['Pessoa com microfone no púlpito','Pessoa com microfone e braço levantado','Registro de costas no palco','Participante de perfil no público','Participante com braço levantado sob luz intensa','Silhueta com braços levantados sob luz cênica','Equipe recepcionando participante com guarda-chuva','Músico com violão no palco']},
+ {t:'Edição fotográfica',k:'f/edicao-',p:'Minha participação: edição das imagens, em cores e preto e branco. Captação feita por terceiros.',a:['Participante com as mãos juntas sob iluminação quente','Retrato de participante em preto e branco','Participante ajoelhado sob iluminação azulada']}
 ];
 const WALL=['c/sara-terapia-online/01','c/centurian-correr/01','p/parque-1','c/olhar/01','p/fellipe-2','c/sara-outubro-rosa/01','c/centurian-livro/01','p/sara-raiva','p/parque-3','c/sara-ansiedade/01','p/fellipe-1','c/sara-outubro-rosa/04','p/parque-2','c/centurian-correr/02','p/parque-4','c/sara-ansiedade/04','c/olhar/04','p/fellipe-3','c/centurian-livro/05','p/sara-vida-40'];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -283,6 +374,17 @@ $('grid').innerHTML=POST.map(([d,t],i)=>`
   <div class="im"><img src="${src('p/'+d)}" alt="${esc(t)}" loading="lazy" decoding="async"></div>
  </figure>`).join('');
 const POSTSET={t:'Posts de Instagram',c:'Instagram · post',s:POST.map(p=>'p/'+p[0])};
+SETS.dz={t:'Design gráfico',c:'Design',s:['d/divulgacao','d/conceito']};
+
+/* fotografia */
+$('fotos').innerHTML=FOTO.map((g,gi)=>{const id=`f${gi}`;const n=g.a.length;SETS[id]={t:g.t,c:'Fotografia',s:g.a.map((_,i)=>g.k+p2(i+1))};return `
+ <div class="grp rv">
+  <div class="gh"><div><small>${p2(n)} fotos</small><h4>${esc(g.t)}</h4></div>${g.p?`<p>${esc(g.p)}</p>`:''}</div>
+  <div class="ph${g.q?' q':''}">${SETS[id].s.map((d,i)=>`
+   <figure data-set="${id}" data-i="${i}" tabindex="0" role="button" aria-label="Ampliar foto ${i+1} de ${n}: ${esc(g.t)}">
+    <div class="im"><img src="${src(d)}" alt="${esc(g.a[i])}" loading="lazy" decoding="async"></div>
+   </figure>`).join('')}</div>
+ </div>`}).join('');
 
 /* tela cheia */
 const lb=$('lb'),lbs=$('lbs');let cur=null,back=null;
