@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Marisa Gabriela · Portfólio de design</title>
-<meta name="claude:search" content="Portfólio de design gráfico para redes sociais, com carrosséis e posts de Instagram organizados por cliente. Fundo escuro com título dourado em serifa, faixa bege de apresentação, fileiras de carrosséis que deslizam e abrem em tela cheia, grade de posts com filtro e contatos no fim. Parece um portfólio de designer ou de social media.">
+<meta name="claude:search" content="Portfólio de design gráfico para redes sociais, com carrosséis completos e posts de Instagram. Fundo escuro com título dourado em serifa, faixa bege de apresentação, fileiras de carrosséis que deslizam e abrem em tela cheia, grade de posts em três colunas e contatos no fim. Parece um portfólio de designer ou de social media.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Portfólio de design de Marisa Gabriela Barros: carrosséis e posts para Instagram.">
 <meta property="og:title" content="Marisa Gabriela · Portfólio de design">
@@ -57,14 +57,6 @@ h1{margin:14px 0 22px -.05em;font:400 clamp(92px,16vw,232px)/.78 "Cormorant Gara
 .go:hover{color:var(--gold)}
 @media(max-width:760px){.wall{left:-20%;right:-20%;opacity:.28}.hero:before{background:linear-gradient(90deg,rgba(21,19,19,.92),rgba(21,19,19,.7)),linear-gradient(0deg,var(--bg),transparent 22%)}}
 
-/* faixa de clientes */
-.strip{padding:0;border-block:1px solid var(--line);background:var(--bg2);overflow:hidden}
-.track{display:flex;width:max-content;animation:roll 42s linear infinite}
-.strip:hover .track{animation-play-state:paused}
-.track span{display:flex;align-items:center;gap:34px;padding:22px 17px;font:italic 400 clamp(24px,2.6vw,32px)/1 "Cormorant Garamond",Georgia,serif;white-space:nowrap;color:#e7dfd5}
-.track span:after{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
-@keyframes roll{to{transform:translateX(-50%)}}
-
 /* apresentação */
 .about{background:var(--tan);color:var(--brown)}
 .about .lab{color:#6d5243}
@@ -82,10 +74,9 @@ h1{margin:14px 0 22px -.05em;font:400 clamp(92px,16vw,232px)/.78 "Cormorant Gara
 @media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}}
 
 /* carrosséis */
-.cli{margin-top:clamp(56px,7vw,96px);padding-top:28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap}
-.cli h3{margin:0;font:400 clamp(34px,4.4vw,52px)/1 "Cormorant Garamond",Georgia,serif}
-.cli p{margin:0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
-.car{margin-top:38px}
+#cars{margin-top:clamp(48px,6vw,84px)}
+.car{padding-top:26px;border-top:1px solid var(--line)}
+.car+.car{margin-top:clamp(52px,6vw,84px)}
 .car-h{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
 .car-h small{display:block;font-size:10.5px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
 .car-h h4{margin:6px 0 0;font:italic 400 clamp(24px,2.6vw,32px)/1.1 "Cormorant Garamond",Georgia,serif}
@@ -107,14 +98,8 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
 .posts{background:var(--cream);color:#231c1a}
 .posts .lab{color:var(--wine)}
 .posts .head p{color:#6b5d55}
-.flt{display:flex;flex-wrap:wrap;gap:10px;margin:40px 0 34px}
-.flt button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(35,28,26,.3);background:transparent;font-size:14px;color:#231c1a}
-.flt button[aria-pressed=true]{background:#231c1a;color:var(--cream);border-color:#231c1a}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,215px),1fr));gap:30px 18px}
-.grid figcaption{border-color:rgba(35,28,26,.18);color:#6b5d55}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.6vw,18px);margin-top:clamp(40px,5vw,64px)}
 .grid .im{background:#e3dbd0}
-.grid figure[hidden]{display:none}
-@media(max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.grid figcaption{font-size:9px;letter-spacing:.14em}}
 
 /* contato */
 .final{background:var(--wine)}
@@ -151,7 +136,7 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
 /* entrada suave */
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}
 .js .rv.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.col,.track{animation:none}.js .rv{opacity:1;transform:none;transition:none}figure img{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.col{animation:none}.js .rv{opacity:1;transform:none;transition:none}figure img{transition:none}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -177,8 +162,6 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
   </div>
 </header>
 
-<div class="strip" aria-label="Clientes"><div class="track" id="track"></div></div>
-
 <section class="about" id="sobre">
   <div class="in ab">
     <div class="rv">
@@ -189,7 +172,7 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
         <div><small>Formação</small><b>Técnico em Administração</b></div>
         <div><small>Aprendizado</small><b>Curso de Photoshop e design na SAGA</b></div>
         <div><small>Foco</small><b>Carrosséis e posts para Instagram</b></div>
-        <div><small>Segmentos</small><b>Saúde, aviação e marketing</b></div>
+        <div><small>Personalidade</small><b>Curiosa e sempre disposta a aprender</b></div>
       </div>
     </div>
     <div class="fan rv" aria-hidden="true">
@@ -210,9 +193,8 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
 
 <section class="posts" id="posts">
   <div class="in">
-    <p class="lab">03 / Peças únicas</p>
-    <div class="head rv"><h2>Posts<br>e capas.</h2><p>Capas de carrossel, capas de reels e posts avulsos. Clique para ampliar.</p></div>
-    <div class="flt" id="flt" role="group" aria-label="Filtrar por cliente"></div>
+    <p class="lab">03 / Posts</p>
+    <div class="head rv"><h2>Posts de<br>Instagram.</h2><p>Posts únicos, de uma lâmina só. Clique para ampliar.</p></div>
     <div class="grid" id="grid"></div>
   </div>
 </section>
@@ -247,81 +229,60 @@ figcaption{display:flex;justify-content:space-between;gap:10px;padding:11px 0 9p
 
 <script>
 {
+/* carrosséis: pasta e número de lâminas (sem nome de cliente nem título) */
 const CAR=[
- {c:'Sara Possamai',s:'Psicóloga · Gestalt-terapia',v:[
-  {t:'Terapia online funciona?',d:'sara-terapia-online',n:6},
-  {t:'A Gestalt-terapia é a base de como eu atendo',d:'sara-gestalt-base',n:6},
-  {t:'Outubro Rosa nos fala sobre olhar para dentro',d:'sara-outubro-rosa',n:5},
-  {t:'Coisas não óbvias que aprendi sobre ansiedade',d:'sara-ansiedade',n:5}]},
- {c:'Centurian Aviation',s:'Pilotos e aviação executiva',v:[
-  {t:'Você não para de correr atrás',d:'centurian-correr',n:5},
-  {t:'Eu demorei anos pra virar piloto nos Estados Unidos',d:'centurian-livro',n:5}]},
- {c:'Anúncios e criativos',s:'Conteúdo educativo de marketing',v:[
-  {t:'Qual desses anúncios vendeu mais?',d:'olhar',n:9}]}
+ {d:'centurian-correr',n:5},
+ {d:'sara-terapia-online',n:6},
+ {d:'olhar',n:9},
+ {d:'sara-outubro-rosa',n:5},
+ {d:'centurian-livro',n:5},
+ {d:'sara-ansiedade',n:5}
 ];
+/* posts únicos: arquivo e texto alternativo (só para leitor de tela) */
 const POST=[
- ['fellipe-2','Dr. Fellipe Lima','Ele cruzou a linha de chegada'],
- ['parque-1','Agência Parque','Escritório que cresce só de indicação'],
- ['sara-raiva','Sara Possamai','Raiva e hiperadaptação'],
- ['fellipe-3','Dr. Fellipe Lima','A caneta do emagrecimento'],
- ['parque-3','Agência Parque','Reunião de marketing com pauta de CFO'],
- ['sara-dia-mundial','Sara Possamai','Dia Mundial da Saúde Mental'],
- ['fellipe-1','Dr. Fellipe Lima','Seu rendimento caiu?'],
- ['parque-4','Agência Parque','Desde 2009 auditamos operações comerciais'],
- ['sara-vida-40','Sara Possamai','Por que a vida travou perto dos 40?'],
- ['parque-2','Agência Parque','Reunião de marketing: CAC e LTV'],
- ['sara-12-outubro','Sara Possamai','12 de outubro'],
- ['sara-gestalt-para-que','Sara Possamai','Na Gestalt-terapia, o para quê'],
- ['sara-autoimune','Sara Possamai','Doença autoimune e emoções'],
- ['sara-carreira-40','Sara Possamai','Mudar de carreira depois dos 40'],
- ['sara-pergunta','Sara Possamai','A pergunta deste mês'],
- ['sara-sinais','Sara Possamai','Sinais de que você vive no automático'],
- ['sara-regulacao','Sara Possamai','O que é regulação emocional']
+ ['fellipe-2','Ele cruzou a linha de chegada'],
+ ['parque-1','Escritório que cresce só de indicação'],
+ ['sara-raiva','Raiva e hiperadaptação'],
+ ['fellipe-3','A caneta do emagrecimento'],
+ ['parque-3','Reunião de marketing com pauta de CFO'],
+ ['sara-vida-40','Por que a vida travou perto dos 40?'],
+ ['fellipe-1','Seu rendimento caiu?'],
+ ['parque-4','Desde 2009 auditamos operações comerciais'],
+ ['parque-2','Reunião de marketing: CAC e LTV']
 ];
-const CLI=['Sara Possamai','Dr. Fellipe Lima','Centurian Aviation','Agência Parque','ParqueMed'];
-const WALL=['c/sara-terapia-online/01','c/centurian-correr/01','p/parque-1','c/olhar/01','p/fellipe-2','c/sara-outubro-rosa/01','c/centurian-livro/01','p/sara-raiva','p/parque-3','c/sara-ansiedade/01','p/fellipe-1','c/sara-gestalt-base/01','p/sara-dia-mundial','c/centurian-correr/02','p/parque-4','p/sara-12-outubro','c/olhar/04','p/fellipe-3','c/centurian-livro/05','p/sara-vida-40'];
+const WALL=['c/sara-terapia-online/01','c/centurian-correr/01','p/parque-1','c/olhar/01','p/fellipe-2','c/sara-outubro-rosa/01','c/centurian-livro/01','p/sara-raiva','p/parque-3','c/sara-ansiedade/01','p/fellipe-1','c/sara-outubro-rosa/04','p/parque-2','c/centurian-correr/02','p/parque-4','c/sara-ansiedade/04','c/olhar/04','p/fellipe-3','c/centurian-livro/05','p/sara-vida-40'];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const p2=n=>String(n).padStart(2,'0');
 const $=id=>document.getElementById(id);
 const src=d=>`img/${d}.webp`;
 
-/* parede do topo e faixa */
+/* parede do topo */
 $('wall').innerHTML=[0,1,2,3,4].map(k=>{const im=WALL.filter((_,i)=>i%5===k);const one=im.map(d=>`<img src="${src(d)}" alt="" loading="${k<3?'eager':'lazy'}">`).join('');return `<div class="col">${one}${one}</div>`}).join('');
-const names=CLI.map(n=>`<span>${esc(n)}</span>`).join('');
-$('track').innerHTML=names+names+names+names;
 
 /* carrosséis */
 const SETS={};
-$('cars').innerHTML=CAR.map((g,gi)=>`
- <div class="cli rv"><h3>${esc(g.c)}</h3><p>${esc(g.s)} · ${g.v.length} ${g.v.length>1?'carrosséis':'carrossel'}</p></div>
- ${g.v.map((c,ci)=>{const id=`k${gi}${ci}`;SETS[id]={t:c.t,c:g.c,s:Array.from({length:c.n},(_,i)=>`c/${c.d}/${p2(i+1)}`)};return `
+$('cars').innerHTML=CAR.map((c,ci)=>{const id=`k${ci}`;const nome=`Carrossel ${p2(ci+1)}`;SETS[id]={t:nome,c:'Instagram · carrossel',s:Array.from({length:c.n},(_,i)=>`c/${c.d}/${p2(i+1)}`)};return `
  <div class="car rv">
-  <div class="car-h"><div><small>Instagram / carrossel · ${p2(c.n)} lâminas</small><h4>${esc(c.t)}</h4></div>
+  <div class="car-h"><div><small>Instagram · ${p2(c.n)} lâminas</small><h4>${nome}</h4></div>
    <div class="arw"><button data-r="${id}" data-d="-1" aria-label="Voltar">←</button><button data-r="${id}" data-d="1" aria-label="Avançar">→</button></div></div>
   <div class="row" id="${id}">${SETS[id].s.map((d,i)=>`
-   <figure data-set="${id}" data-i="${i}" tabindex="0" role="button" aria-label="Ampliar lâmina ${i+1} de ${c.n}: ${esc(c.t)}">
+   <figure data-set="${id}" data-i="${i}" tabindex="0" role="button" aria-label="Ampliar lâmina ${i+1} de ${c.n} do ${nome.toLowerCase()}">
     <div class="im"><img src="${src(d)}" alt="" loading="lazy" decoding="async"></div>
     <figcaption><span>${p2(i+1)} / ${p2(c.n)}</span><span aria-hidden="true">+</span></figcaption>
    </figure>`).join('')}</div>
   <div class="bar"><i></i></div>
- </div>`}).join('')}`).join('');
+ </div>`}).join('');
 
 const bar=r=>{const b=r.parentElement.querySelector('.bar i');b.style.width=Math.min(100,(r.scrollLeft+r.clientWidth)/r.scrollWidth*100)+'%'};
 document.querySelectorAll('.row').forEach(r=>{bar(r);r.addEventListener('scroll',()=>bar(r),{passive:true})});
 addEventListener('resize',()=>document.querySelectorAll('.row').forEach(bar));
 
 /* posts */
-const cnt={};
-$('grid').innerHTML=POST.map(([d,c,t],i)=>{cnt[c]=(cnt[c]||0)+1;return `
- <figure data-c="${esc(c)}" data-i="${i}" tabindex="0" role="button" aria-label="Ampliar: ${esc(t)}">
+$('grid').innerHTML=POST.map(([d,t],i)=>`
+ <figure data-i="${i}" tabindex="0" role="button" aria-label="Ampliar post ${i+1} de ${POST.length}">
   <div class="im"><img src="${src('p/'+d)}" alt="${esc(t)}" loading="lazy" decoding="async"></div>
-  <figcaption><span>${esc(c)} / ${p2(cnt[c])}</span><span aria-hidden="true">+</span></figcaption>
- </figure>`}).join('');
-const fl=['Todos',...new Set(POST.map(p=>p[1]))];
-$('flt').innerHTML=fl.map((f,i)=>`<button aria-pressed="${i===0}" data-f="${esc(f)}">${esc(f)}</button>`).join('');
-$('flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- $('flt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
- const f=b.dataset.f;$('grid').querySelectorAll('figure').forEach(x=>x.hidden=!(f==='Todos'||x.dataset.c===f))});
+ </figure>`).join('');
+const POSTSET={t:'Posts de Instagram',c:'Instagram · post',s:POST.map(p=>'p/'+p[0])};
 
 /* tela cheia */
 const lb=$('lb'),lbs=$('lbs');let cur=null,back=null;
@@ -338,10 +299,7 @@ $('lbp').addEventListener('click',()=>go(at()-1));
 $('lbn').addEventListener('click',()=>go(at()+1));
 const pick=f=>{
  if(f.dataset.set) return open(SETS[f.dataset.set],+f.dataset.i,f);
- const vis=[...$('grid').querySelectorAll('figure:not([hidden])')];
- const one=vis.map(x=>POST[+x.dataset.i]);
- const fil=$('flt').querySelector('[aria-pressed=true]').dataset.f;
- open({t:fil==='Todos'?'Posts e capas':fil,c:fil==='Todos'?'Peças únicas':fil,s:one.map(p=>'p/'+p[0])},vis.indexOf(f),f)};
+ open(POSTSET,+f.dataset.i,f)};
 document.addEventListener('click',e=>{
  const b=e.target.closest('.arw button');
  if(b){const r=$(b.dataset.r);const w=r.querySelector('figure').offsetWidth+16;r.scrollBy({left:b.dataset.d*w*Math.max(1,Math.floor(r.clientWidth/w)),behavior:'smooth'});return}
